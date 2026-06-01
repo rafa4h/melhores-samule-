@@ -1,0 +1,87 @@
+
+
+#primeiro{
+color:darkgreen;
+font-size: 25px;
+text-align: center;
+background-color: rgb(255, 255, 255);
+border-radius: 10px;
+}
+
+h2{
+color:rgb(116, 31, 31);
+font-size: 50px;
+text-align: center;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: rgb(230, 230, 230);
+background-color: rgb(255, 255, 255);
+border-radius: 10px;
+}
+
+#segundo{
+color:rgb(87, 57, 57);
+font-size: 25px;
+text-align: center;
+background-color: rgb(255, 255, 255);
+border-radius: 10px;
+}
+
+h3{
+color:rgb(107, 107, 107);
+font-size: 50px;
+text-align: center;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: rgb(0, 0, 0);
+background-color: rgb(255, 255, 255);
+border-radius: 10px;
+}
+
+#terceiro{
+color:rgb(97, 97, 97);
+font-size: 25px;
+text-align: center;
+background-color: rgb(255, 255, 255);
+border-radius: 5px;
+border: solid 5px black
+}
+
+.foto {
+    display: flex;           
+    justify-content: center;  
+    align-items: center;     
+    margin: 20px 0;          
+}
+
+.foto img {
+    border-radius: 20px;
+    width: 500px;      
+    max-width: 100%;         
+    height: auto;
+}
+body{
+    background-image: url('https://cms-assets.xboxservices.com/assets/65/15/6515e0be-8482-48bb-97f9-737010626408.jpg?n=Minecraft_Sneaky-Slider-1084_Tiny-Takeover_1600x675.jpg%202');
+    background-size: 200%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.tabela-texturas {
+    border-radius: 10px;
+    background-color: #ffffff;
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;          
+}
+.fotos {
+    display: flex;           
+    justify-content: center;  
+    align-items: center;     
+    margin: 20px 0;          
+}
+
+.fotos img {
+    border-radius: 20px;
+    width: 500px;      
+    max-width: 100%;         
+    height: auto;
+}
