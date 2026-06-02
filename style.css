@@ -6,6 +6,34 @@ font-size: 25px;
 text-align: center;
 background-color: rgb(255, 255, 255);
 border-radius: 10px;
+border-radius: 5px;
+border: solid 5px black;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+}
+
+#primeiro:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1{
+color:rgb(116, 31, 31);
+font-size: 50px;
+text-align: center;
+-webkit-text-stroke-width: 1px;
+-webkit-text-stroke-color: rgb(230, 230, 230);
+background-color: rgb(255, 255, 255);
+border-radius: 10px;
+border-radius: 5px;
+border: solid 5px rgb(9, 31, 14);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+}
+
+h1:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
 
 h2{
@@ -16,6 +44,15 @@ text-align: center;
 -webkit-text-stroke-color: rgb(230, 230, 230);
 background-color: rgb(255, 255, 255);
 border-radius: 10px;
+border-radius: 5px;
+border: solid 5px rgb(9, 31, 14);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+}
+
+h2:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
 
 #segundo{
@@ -24,6 +61,15 @@ font-size: 25px;
 text-align: center;
 background-color: rgb(255, 255, 255);
 border-radius: 10px;
+border-radius: 5px;
+border: solid 5px black;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+}
+
+#segundo:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
 
 h3{
@@ -33,7 +79,15 @@ text-align: center;
 -webkit-text-stroke-width: 1px;
 -webkit-text-stroke-color: rgb(0, 0, 0);
 background-color: rgb(255, 255, 255);
-border-radius: 10px;
+border-radius: 5px;
+border: solid 5px rgb(9, 31, 14);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
+}
+
+h3:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
 
 #terceiro{
@@ -42,14 +96,22 @@ font-size: 25px;
 text-align: center;
 background-color: rgb(255, 255, 255);
 border-radius: 5px;
-border: solid 5px black
+border: solid 5px black;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+cursor: pointer;
 }
+
+#terceiro:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
 
 .foto {
     display: flex;           
     justify-content: center;  
     align-items: center;     
-    margin: 20px 0;          
+    margin: 20px 0;       
 }
 
 .foto img {
@@ -57,7 +119,15 @@ border: solid 5px black
     width: 500px;      
     max-width: 100%;         
     height: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
 }
+
+.foto img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
 body{
     background-image: url('https://cms-assets.xboxservices.com/assets/65/15/6515e0be-8482-48bb-97f9-737010626408.jpg?n=Minecraft_Sneaky-Slider-1084_Tiny-Takeover_1600x675.jpg%202');
     background-size: 200%;
@@ -70,8 +140,20 @@ body{
     background-color: #ffffff;
     border-collapse: collapse;
     width: 80%;
-    margin: 20px auto;          
+    margin: 20px auto; 
+    border-radius: 5px;
+    border: solid 5px black;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;         
 }
+
+.tabela-texturas:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+
 .fotos {
     display: flex;           
     justify-content: center;  
@@ -84,4 +166,46 @@ body{
     width: 500px;      
     max-width: 100%;         
     height: auto;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.fotos img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.musica {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.musica a {
+    display: inline-block;
+    background-color: #4AA52E; 
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none; 
+    padding: 15px 30px;
+    border-radius: 5px;
+    border: solid 4px #2A5A1B; 
+    box-shadow: 0px 5px 0px #1A3A10; 
+    text-shadow: 2px 2px 0px #000; 
+    transition: all 0.2s ease;
+    font-family: sans-serif;
+}
+
+.musica a:hover {
+    background-color: #5BC236; 
+    cursor: pointer;
+    transform: translateY(-2px);
+    box-shadow: 0px 7px 0px #1A3A10;
+}
+
+.musica a:active {
+    transform: translateY(4px);
+    box-shadow: 0px 1px 0px #1A3A10;
 }
